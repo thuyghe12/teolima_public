@@ -3329,8 +3329,8 @@
       ],
       "area": "architecture-center",
       "pillar": null,
-      "hash": "14844d7f6a7b3ff1",
-      "retrieved": "2026-11-19",
+      "hash": "eec0822ec5d42678",
+      "retrieved": "2026-11-30",
       "sections": [
         {
           "id": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/search-blob-metadata",
@@ -3349,7 +3349,7 @@
             "Architecture"
           ],
           "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/search-blob-metadata#architecture",
-          "text": "*Download a [PowerPoint file](https://arch-center.azureedge.net/search-blob-metadata.pptx) of this architecture.*"
+          "text": "[](/en-us/azure/architecture/ai-ml/architecture/_images/search-blob-metadata.png#lightbox)\n\n*Download a [PowerPoint file](https://arch-center.azureedge.net/search-blob-metadata.pptx) of this architecture.*"
         },
         {
           "id": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/architecture/search-blob-metadata#data-flow",
@@ -7412,8 +7412,8 @@
       ],
       "area": "architecture-center",
       "pillar": null,
-      "hash": "686867c0da34f646",
-      "retrieved": "2026-11-19",
+      "hash": "3324d20772282995",
+      "retrieved": "2026-11-30",
       "sections": [
         {
           "id": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/generative-ai-gateway",
@@ -7540,7 +7540,7 @@
             "Cost Optimization"
           ],
           "url": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/generative-ai-gateway#cost-optimization",
-          "text": "Cost Optimization focuses on ways to reduce unnecessary expenses and improve operational efficiencies. For more information, see [Design review checklist for Cost Optimization](/en-us/azure/well-architected/cost-optimization/checklist).\n\nAll API gateways incur runtime costs that grow as you add reliability, security, and performance features. Introducing APIOps management also increases operational costs. Weigh those costs against the value that the gateway delivers. The goal is a net-positive trade-off where gateway capabilities justify the implementation and maintenance investment. In some workloads, you can offset costs by charging back usage to consumers.\n\nTo help manage costs when you develop and test a gateway, consider using a simulated endpoint for Foundry models. For example, use the solution in the [Azure OpenAI API simulator](https://github.com/microsoft/aoai-api-simulator/) GitHub repository.\n\nImplement caching strategies in the gateway to optimize costs. Caching can help reduce the number of calls made to Foundry, which can save costs, especially for frequently accessed data or common requests. However, you need to carefully design caching strategies to ensure that they don't serve stale data or interfere with the freshness requirements of your workload."
+          "text": "Cost Optimization focuses on ways to reduce unnecessary expenses and improve operational efficiencies. For more information, see [Design review checklist for Cost Optimization](/en-us/azure/well-architected/cost-optimization/checklist).\n\nAll API gateways incur runtime costs that grow as you add reliability, security, and performance features. Introducing APIOps management also increases operational costs. Weigh those costs against the value that the gateway delivers. The goal is a net-positive trade-off where gateway capabilities justify the implementation and maintenance investment. In some workloads, you can offset costs by charging back usage to consumers.\n\nImplement caching strategies in the gateway to optimize costs. Caching can help reduce the number of calls made to Foundry, which can save costs, especially for frequently accessed data or common requests. However, you need to carefully design caching strategies to ensure that they don't serve stale data or interfere with the freshness requirements of your workload."
         },
         {
           "id": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/generative-ai-gateway#operational-excellence",
