@@ -18,8 +18,8 @@
       "trail": [],
       "area": "cloud-adoption",
       "pillar": null,
-      "hash": "6bac2f5c0db5f064",
-      "retrieved": "2026-11-19",
+      "hash": "9de62a33f893c557",
+      "retrieved": "2026-12-21",
       "sections": [
         {
           "id": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents",
@@ -81,13 +81,13 @@
           "text": "AI agents introduce risk because they access business information and act in connected systems. An agent can expose sensitive data or take an unintended action. Greater autonomy increases the impact of errors. Organizations manage this risk by limiting agent access and by requiring human approval for higher-risk actions. Microsoft provides capabilities for each risk area.\n\n| Risk category | Microsoft solution | Description |\n| --- | --- | --- |\n| **Agent governance** | Microsoft Agent 365 | Provides centralized visibility and lifecycle governance across Microsoft and supported third-party agents. |\n| **Agent security** | Microsoft Entra Agent ID and Microsoft Defender | Help secure agent identities and detect threats involving agents. |\n| **Data governance** | Microsoft Purview | Helps protect sensitive information accessed or processed by agents. |\n| **Agent behavior** | Prebuilt SaaS agents, Microsoft Copilot agents, Microsoft Copilot Studio, and Microsoft Foundry | Provide product-specific controls and safeguards to manage agent behavior and reduce the risk of unintended actions. |\n\nThese capabilities help organizations adopt agents within acceptable risk boundaries. For more information, see [Agent governance](architecture-governance#2-governance)."
         },
         {
-          "id": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents#6-how-to-adopt-ai-agents",
-          "heading": "6. How to adopt AI agents",
+          "id": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents#5-how-to-adopt-ai-agents",
+          "heading": "5. How to adopt AI agents",
           "headings": [
             "AI agent adoption strategy",
-            "6. How to adopt AI agents"
+            "5. How to adopt AI agents"
           ],
-          "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents#6-how-to-adopt-ai-agents",
+          "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents#5-how-to-adopt-ai-agents",
           "text": "Organizations can use the Microsoft Cloud Adoption Framework to evaluate whether to invest in AI agents and prepare for adoption. The framework helps teams assess business value and organizational readiness before establishing the governance and operational standards needed to deploy agents.\n\n[](images/ai-agent-adoption-process.svg#lightbox)\n\n[Diagram showing the phases of AI agent adoption process: Organizational readiness, Architecture and governance, and operational standards.](images/ai-agent-adoption-process.svg#lightbox)\n\n1. **[Organizational readiness](organizational-readiness)**: Learn how to plan AI agent adoption through clear ownership, workforce preparation, financial management, and use-case prioritization.\n2. **[Architecture and governance](architecture-governance)**: Learn how to establish architecture standards and governance controls for AI agents across your organization.\n3. **[Operational standards](operational-standards)**: Establish requirements for evaluating agent behavior, monitoring actions, and managing agents throughout their lifecycle."
         }
       ]
